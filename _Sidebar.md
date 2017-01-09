@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Design]]
   - [[Task Types]]
   - [[Phases]]
   - [[Evaluation Rules]]
