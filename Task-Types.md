@@ -9,12 +9,12 @@ Identify, converting and enhancing are the types supported today, but there are 
 There might be additional types not listed above. 
 
 ## Identify ##
-###Assumption 1###
+### Assumption 1 ###
 The file extension is sufficient to identify a file type.
 
 Caveats: Even under this assumption, there is still one case that needs solving. Many xml-formats have the same extension (xml), but it would be useful if one could provide an implementation for a specific xml-format in a separate bundle.
 
-###Assumption 2###
+### Assumption 2 ###
 The item to identify is always a single file.
 
 Caveats: The item may be a fileset, with or without a known manifest or master file. The item might be a URL.
@@ -35,7 +35,7 @@ Properties of the enhance type:
 - Enhancements cannot make any assumptions about the state of the input except for its identity and validity
 - An enhancer should be designed so that chaining the part any number of times directly after each other yields the same result as including the part only once.
 
-##Tap##
+## Tap ##
 Tap is a read-only task which produces a side effect, such as copying the intermediary result or uploading files to a server.
 
 Properties of the tap type:
