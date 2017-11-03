@@ -1,12 +1,12 @@
-Identify, converting and enhancing are the types supported today, but there are additional types of activities that should be supported:
+The following types are supported today:
 - Identify `?>`
 - Verify `!>`
+- Convert `->`
+- Enhance `+>`
+
+These additional types could be supported in the future:
 - Fix `~>`
 - Tap `^>`
-- Enhance `+>`
-- Convert `->`
-
-There might be additional types not listed above. 
 
 ## Identify ##
 ### Assumption 1 ###
@@ -18,6 +18,9 @@ Caveats: Even under this assumption, there is still one case that needs solving.
 The item to identify is always a single file.
 
 Caveats: The item may be a fileset, with or without a known manifest or master file. The item might be a URL.
+
+## Verify ##
+...
 
 ## Convert ##
 Properties of the convert type:
@@ -34,6 +37,9 @@ Properties of the enhance type:
 - Enhancements cannot be required by other parts
 - Enhancements cannot make any assumptions about the state of the input except for its identity and validity
 - An enhancer should be designed so that chaining the part any number of times directly after each other yields the same result as including the part only once.
+
+## Fix ##
+...
 
 ## Tap ##
 Tap is a read-only task which produces a side effect, such as copying the intermediary result or uploading files to a server.
