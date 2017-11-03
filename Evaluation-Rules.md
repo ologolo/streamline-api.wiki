@@ -21,7 +21,7 @@ would be shorter than
 
 but would not be as good as the latter.
 
-In this example, ?> indicates identifying, !> indicates verifying and -> indicates converting.
+In this example, `?>` indicates identifying, `!>` indicates verifying and `->` indicates converting.
 
 ## Rule 3b - Path length, Transformation phase ##
 In the transformation phase, a shorter path is preferred over a longer one.
